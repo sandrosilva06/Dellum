@@ -48,7 +48,7 @@ app.post('/create-checkout-session', async (req, res) => {
 
   try {
     const session = await stripe.checkout.sessions.create({
-      payment_method_types: ['card', 'mb_way', 'multibanco', 'klarna', 'revolut_pay'],
+      payment_method_types: ['card', 'mb_way', 'multibanco', 'klarna'],
       line_items: lineItems,
       mode: 'payment',
       locale: 'pt',
