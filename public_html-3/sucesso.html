@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dellum — Pagamento Confirmado</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400&family=Jost:wght@300;400&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Jost', sans-serif;
+      background: #faf9f7;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 40px 20px;
+    }
+    .success-box {
+      background: #fff;
+      max-width: 520px;
+      width: 100%;
+      padding: 64px 56px;
+      text-align: center;
+      border-top: 3px solid #8b7355;
+    }
+    .success-icon {
+      font-size: 40px;
+      margin-bottom: 24px;
+      display: block;
+    }
+    .success-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 36px;
+      font-weight: 300;
+      color: #111;
+      margin-bottom: 16px;
+    }
+    .success-msg {
+      font-size: 14px;
+      color: #5a5a5a;
+      line-height: 1.8;
+      margin-bottom: 40px;
+    }
+    .back-btn {
+      display: inline-block;
+      background: #111;
+      color: #fff;
+      padding: 16px 40px;
+      font-family: 'Jost', sans-serif;
+      font-size: 11px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+    .back-btn:hover { background: #1c1c1c; }
+  </style>
+</head>
+<body>
+  <div class="success-box">
+    <span class="success-icon">✦</span>
+    <h1 class="success-title">Encomenda Confirmada</h1>
+    <p class="success-msg">
+      O teu pagamento foi processado com sucesso.<br>
+      Receberás um email de confirmação em breve.<br>
+      Obrigado por escolheres a Dellum.
+    </p>
+    <a href="/" class="back-btn">Voltar à Loja</a>
+  </div>
+</body>
+</html>

@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dellum — Almofadas Decorativas de Luxo | Design de Interiores Premium</title>
+  <meta name="description" content="Dellum — Almofadas decorativas de luxo para interiores sofisticados. Tecidos nobres, acabamentos artesanais, design atemporal." />
+  <meta name="keywords" content="almofadas decorativas luxo, almofadas decoração, almofadas premium portugal, almofadas design interiores, decoração casa luxo, dellum" />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="Dellum" />
+  <link rel="canonical" href="https://www.dellum.pt/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.dellum.pt/" />
+  <meta property="og:title" content="Dellum — Almofadas Decorativas de Luxo" />
+  <meta property="og:description" content="Almofadas decorativas de luxo para interiores sofisticados. Tecidos nobres, design atemporal." />
+  <meta property="og:image" content="https://www.dellum.pt/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Dellum — Almofadas Decorativas de Luxo" />
+  <meta name="twitter:description" content="Almofadas decorativas de luxo para interiores sofisticados." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Dellum",
+    "url": "https://www.dellum.pt",
+    "description": "Almofadas decorativas de luxo para interiores sofisticados",
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "PT"
+    }
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="announcement">
+    Embalagem de oferta · Devoluções sem custo
+  </div>
+
+  <header>
+    <div class="header-inner">
+      <a href="#" class="logo">Dellum</a>
+      <nav>
+        <a href="#almofadas" class="active">Almofadas</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#avaliacoes">Avaliações</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <div class="header-actions">
+        <button class="cart-btn" onclick="openCart()" aria-label="Carrinho">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <path d="M16 10a4 4 0 01-8 0"/>
+          </svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-left">
+      <p class="hero-tag">Coleção Premium 2025</p>
+      <h1 class="hero-title">O detalhe que<br><em>transforma</em><br>um espaço.</h1>
+      <p class="hero-subtitle">Almofadas decorativas artesanais com tecidos selecionados a nível global. Cada peça é pensada para elevar a estética do teu interior.</p>
+      <div class="hero-cta-group">
+        <a href="#almofadas" class="btn-primary">Explorar Coleção</a>
+        <button class="btn-ghost">Saiba mais</button>
+      </div>
+    </div>
+    <div class="hero-right">
+      <img src="public/hero-cylinder.jpeg" alt="Dellum" class="hero-image" />
+    </div>
+  </section>
+
+  <div class="trust-bar">
+    <div class="trust-inner">
+      <div class="trust-item">
+        <span class="trust-icon">✦</span>
+        <span class="trust-label">Feito à Mão</span>
+        <span class="trust-sub">Artesanato português</span>
+      </div>
+      <div class="trust-item">
+        <span class="trust-icon">◈</span>
+        <span class="trust-label">Entrega Rápida</span>
+        <span class="trust-sub">Para todo Portugal</span>
+      </div>
+      <div class="trust-item">
+        <span class="trust-icon">◇</span>
+        <span class="trust-label">Tecidos Nobres</span>
+        <span class="trust-sub">Selecionados globalmente</span>
+      </div>
+      <div class="trust-item">
+        <span class="trust-icon">⊕</span>
+        <span class="trust-label">Pagamento Seguro</span>
+        <span class="trust-sub">Via Stripe</span>
+      </div>
+    </div>
+  </div>
+
+  <section class="products-section" id="almofadas">
+    <div class="section-header">
+      <span class="section-tag">Coleção Completa</span>
+      <h2 class="section-title">Almofadas <em>Decorativas</em></h2>
+      <p class="section-desc">Cada peça é uma expressão de estilo.</p>
+    </div>
+    <div class="products-filters">
+      <button class="filter-btn active">Almofadas Premium</button>
+    </div>
+    <div class="products-grid" id="productsGrid"></div>
+  </section>
+
+  <section class="features-section" id="sobre">
+    <div class="features-inner">
+      <div class="features-header">
+        <div>
+          <h2 class="features-title">Feito para<br>durar. Feito para<br><em>impressionar.</em></h2>
+        </div>
+        <div>
+          <p class="features-body">A Dellum nasce da obsessão pela beleza nos detalhes. Cada tecido é selecionado com rigor, cada costura é feita com cuidado artesanal. Porque a decoração não é superficial, é uma forma de expressão.</p>
+        </div>
+      </div>
+      <div class="features-grid">
+        <div class="feature-item">
+          <span class="feature-num">01</span>
+          <h3 class="feature-name">Tecidos Nobres</h3>
+        </div>
+        <div class="feature-item">
+          <span class="feature-num">02</span>
+          <h3 class="feature-name">Design Atemporal</h3>
+        </div>
+        <div class="feature-item">
+          <span class="feature-num">03</span>
+          <h3 class="feature-name">Artesanato Português</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews-section" id="avaliacoes">
+    <div class="reviews-inner">
+      <div class="section-header" style="padding:0; text-align:left">
+        <span class="section-tag">O que dizem de nós</span>
+        <h2 class="section-title">+2.400 clientes<br><em>satisfeitos</em></h2>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Comprei duas almofadas para a sala e toda a gente que visita a minha casa comenta. A qualidade dos tecidos é visível à distância."</p>
+          <span class="review-author">— Ana S., Lisboa</span>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"O acabamento é extraordinário. A costura, o tecido, a embalagem — tudo ao nível dos melhores interiores que já vi."</p>
+          <span class="review-author">— Ricardo M., Porto</span>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Transformei completamente o meu sofá com três almofadas Dellum. É impressionante como um pequeno detalhe muda tudo num espaço."</p>
+          <span class="review-author">— Margarida F., Braga</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="newsletter" id="contacto">
+    <h2 class="newsletter-title">Recebe ofertas exclusivas</h2>
+    <p class="newsletter-sub">Junta-te à nossa lista e sê o primeiro a saber sobre promoções e novidades.</p>
+    <div class="newsletter-form">
+      <input class="newsletter-input" type="email" placeholder="O teu email" />
+      <button class="newsletter-btn">Subscrever</button>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div>
+          <span class="footer-logo">Dellum</span>
+          <p class="footer-desc">Almofadas decorativas de luxo para interiores sofisticados. Tecidos nobres, design atemporal, entrega em Portugal.</p>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Produtos</h4>
+          <ul class="footer-links">
+            <li><a href="#almofadas">Almofadas Premium</a></li>
+            <li><a href="#sobre">Sobre a Coleção</a></li>
+            <li><a href="#avaliacoes">Avaliações</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Ajuda</h4>
+          <ul class="footer-links">
+            <li><a href="#">Política de Devoluções</a></li>
+            <li><a href="#">Contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Empresa</h4>
+          <ul class="footer-links">
+            <li><a href="#">Sobre a Dellum</a></li>
+            <li><a href="#">Política de Privacidade</a></li>
+            <li><a href="#">Termos e Condições</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 Dellum. Todos os direitos reservados.</span>
+        <div class="payment-icons">
+          <span class="payment-badge">Stripe</span>
+          <span class="payment-badge">Klarna</span>
+          <span class="payment-badge">Visa</span>
+          <span class="payment-badge">Mastercard</span>
+          <span class="payment-badge">MB Way</span>
+          <span class="payment-badge">Multibanco</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL PRODUTO -->
+  <div class="modal-overlay" id="modalOverlay" onclick="closeModal(event)">
+    <div class="modal" id="productModal">
+      <div class="modal-image-side" id="modalImage"></div>
+      <div class="modal-info-side" style="position:relative">
+        <button class="modal-close" onclick="closeModalDirect()">✕</button>
+        <p class="modal-tag" id="modalTag"></p>
+        <h2 class="modal-title" id="modalTitle"></h2>
+        <div class="modal-price" id="modalPrice"></div>
+        <p class="modal-desc" id="modalDesc"></p>
+        <ul class="modal-features" id="modalFeatures"></ul>
+        <p class="modal-size-label">Tamanho</p>
+        <div class="modal-sizes">
+          <button class="size-opt active" onclick="selectSize(this, '45x45')">45×45 cm</button>
+        </div>
+        <button class="modal-buy-btn" id="modalBuyBtn">Adicionar ao Carrinho</button>
+        <div class="modal-secure-badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/>
+          </svg>
+          Pagamento seguro · Cartão, MB Way &amp; Multibanco
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CARRINHO SIDEBAR -->
+  <div class="cart-overlay" id="cartOverlay" onclick="closeCart()"></div>
+  <div class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h2 class="cart-title">O teu carrinho</h2>
+      <button class="cart-close" onclick="closeCart()">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="cart-summary-line">
+        <span class="cart-summary-label">Subtotal</span>
+        <span class="cart-summary-value" id="cartSubtotal">€0.00</span>
+      </div>
+      <div class="cart-summary-line">
+        <span class="cart-summary-label">Envio (CTT/DHL)</span>
+        <span class="cart-summary-value" id="cartShipping">€0.00</span>
+      </div>
+      <div class="cart-total-row">
+        <span class="cart-total-label">Total</span>
+        <span class="cart-total-amount" id="cartTotal">€0.00</span>
+      </div>
+      <button class="checkout-btn" onclick="goCheckout()">Finalizar Compra</button>
+      <div class="secure-note">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+        </svg>
+        Pagamento seguro via Stripe
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
